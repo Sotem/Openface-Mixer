@@ -77,7 +77,7 @@
         pkgs:
         let
           engine = mkEngine pkgs;
-          pythonEnv = pkgs.python312.withPackages (ps: [
+          pythonEnv = pkgs.python3.withPackages (ps: [
             ps.pyside6
           ]);
         in
@@ -165,7 +165,7 @@
             pkgs.pipewire.dev
             pkgs.libusb1
             pkgs.alsa-lib
-            (pkgs.python312.withPackages (ps: [ ps.pyside6 ]))
+            (pkgs.python3.withPackages (ps: [ ps.pyside6 ]))
             pkgs.alsa-utils
             pkgs.libpulseaudio
           ];
