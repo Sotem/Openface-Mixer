@@ -132,7 +132,7 @@
 
           meta = {
             description = "TotalMix-style mixer for RME Digiface USB, Fireface 802/800/400/UCX II and HDSPe cards";
-            homepage = "https://github.com/sotem/Openface-Mixer";
+            homepage = "https://github.com/Laurent-Bouchard/Openface-Mixer";
             license = pkgs.lib.licenses.gpl3Plus;
             platforms = pkgs.lib.platforms.linux;
             mainProgram = "openface-mixer";
